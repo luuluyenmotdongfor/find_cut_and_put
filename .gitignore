@@ -1,0 +1,7 @@
+# Bỏ qua các file video
+*.mp4
+*.avi
+*.mkv
+
+# Bỏ qua các thư mục đệm của Python
+__pycache__/
